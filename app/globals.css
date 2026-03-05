@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sand text-ink font-sans;
+}
+
+.prose-content h3 {
+  @apply text-xl font-semibold mt-6 mb-3;
+}
+
+.prose-content p {
+  @apply leading-relaxed mb-4;
+}
